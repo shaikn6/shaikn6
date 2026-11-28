@@ -17,12 +17,17 @@ END = "<!--REPO_COUNT_END-->"
 
 def public_repo_count() -> int:
     """Count the account's own public repos; forks of other projects don't count."""
+    headers = {"Accept": "application/vnd.github+json"}
+    token = os.environ.get("GH_TOKEN")
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
+
     count = 0
     page = 1
     while True:
         req = urllib.request.Request(
             f"https://api.github.com/users/{USERNAME}/repos?type=owner&per_page=100&page={page}",
-            headers={"Accept": "application/vnd.github+json"},
+            headers=headers,
         )
         with urllib.request.urlopen(req) as resp:
             repos = json.load(resp)
