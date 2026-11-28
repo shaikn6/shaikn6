@@ -68,3 +68,22 @@ def test_public_repo_count_excludes_forks_and_follows_full_pages(monkeypatch):
 
     assert update_stats.public_repo_count() == 102
     assert requested_pages == [1, 2, 3]
+
+
+@pytest.mark.parametrize("token, expected", [("test-token", "Bearer test-token"), (None, None)])
+def test_public_repo_count_auth_header(monkeypatch, token, expected):
+    headers = []
+
+    def fake_urlopen(request):
+        headers.append(request.get_header("Authorization"))
+        assert request.get_header("Accept") == "application/vnd.github+json"
+        return io.BytesIO(b"[]")
+
+    monkeypatch.setattr(update_stats.urllib.request, "urlopen", fake_urlopen)
+    if token:
+        monkeypatch.setenv("GH_TOKEN", token)
+    else:
+        monkeypatch.delenv("GH_TOKEN", raising=False)
+    update_stats.public_repo_count()
+
+    assert headers == [expected]
