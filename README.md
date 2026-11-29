@@ -27,7 +27,7 @@ I am a generative AI and LLM engineer focused on fintech, working toward a DBA i
   <img src="https://raw.githubusercontent.com/shaikn6/shaikn6/output/ticker-light.svg" width="100%" alt="Scrolling list of merged pull requests in crewAI, Ray, DSPy, MLflow and other projects"/>
 </picture>
 
-The ticker rebuilds every day from the GitHub API. The code fixes include a streaming event bug in crewAI that I had reported, a path-containment fix in GENesis-AGI, a restart bug in mercury-agent and a manifest error in backtest-integrity-guard. Most of the rest fix documentation that no longer matched the code.
+The ticker rebuilds every day from the GitHub API. The code fixes include [a streaming event bug in crewAI](https://github.com/crewAIInc/crewAI/pull/8061) that I had reported, a path-containment fix in GENesis-AGI, a restart bug in mercury-agent and a manifest error in backtest-integrity-guard. Most of the rest fix documentation that no longer matched the code.
 
 ### Found it, reported it, got credit
 
