@@ -1,0 +1,9 @@
+{
+  "checked": "2026-11-29",
+  "tiles": [
+    {"key": "prs", "label": "merged upstream pull requests", "live": true},
+    {"key": "advisories", "label": "published security advisories with reporter credit", "value": "4", "source": "femto/minion, evalidate, Zipstack/unstract, theopenco/llmgateway"},
+    {"key": "spaces", "label": "live demos on Hugging Face", "value": "8", "source": "huggingface.co/9mark9"},
+    {"key": "tests", "label": "tests at 100% line coverage in llm-gateway", "value": "476", "source": "github.com/shaikn6/llm-gateway"}
+  ]
+}

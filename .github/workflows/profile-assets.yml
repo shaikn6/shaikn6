@@ -32,6 +32,11 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 scripts/generate_activity_graph.py
 
+      - name: Generate evidence cards
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/generate_evidence_cards.py --fetch
+
       - name: Merge outputs
         run: cp dist/*.svg profile-assets/
 

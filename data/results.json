@@ -1,0 +1,13 @@
+{
+  "title": "Honest results",
+  "subtitle": "Each pair is my model or method against a plain baseline, measured and written up as it came out",
+  "rows": [
+    {"project": "trade-arena", "metric": "Sharpe after costs", "mine_label": "gradient boosting", "mine": 0.24, "base_label": "buy and hold", "base": 0.65, "higher_is_better": true, "caveat": "No strategy beat buy-and-hold. Assets were picked with hindsight", "source": "https://github.com/shaikn6/trade-arena"},
+    {"project": "orbitwatch", "metric": "decision cost, lower is better", "mine_label": "learned PPO policy", "mine": 0.0819, "base_label": "tuned threshold rule", "base": 0.0735, "higher_is_better": false, "caveat": "The learned policy does not beat the rule", "source": "https://github.com/shaikn6/orbitwatch"},
+    {"project": "agent-autopsy", "metric": "failures found", "mine_label": "rule engine", "mine": 2.9, "base_label": "step-count baseline", "base": 19.2, "higher_is_better": true, "unit": "%", "caveat": "Does not beat simple baselines on outside traces", "source": "https://github.com/shaikn6/agent-autopsy-demo"},
+    {"project": "llm-safety-auditor", "metric": "F1 on BeaverTails", "mine_label": "my rule detector", "mine": 0.209, "base_label": "refusal keywords", "base": 0.743, "higher_is_better": true, "caveat": "On outside data it does no better than counting refusals", "source": "https://github.com/shaikn6/llm-safety-auditor-demo"},
+    {"project": "nano-finbert", "metric": "test accuracy", "mine_label": "model built from scratch", "mine": 0.760, "base_label": "TF-IDF + logistic regression", "base": 0.828, "higher_is_better": true, "caveat": "A teaching model, not a production classifier", "source": "https://github.com/shaikn6/nano-finbert"},
+    {"project": "lethe", "metric": "evidence in top 10, LoCoMo", "mine_label": "ranking learned from feedback", "mine": 0.707, "base_label": "best hand-set weights", "base": 0.641, "higher_is_better": true, "caveat": "Ties the best hand-set rule on LongMemEval. Feedback is simulated", "source": "https://github.com/shaikn6/lethe"},
+    {"project": "nvidia-nim-rag", "metric": "recall at 1", "mine_label": "cross-encoder rerank", "mine": 0.964, "base_label": "dense retrieval", "base": 0.857, "higher_is_better": true, "caveat": "Only 28 queries, too small to rank techniques", "source": "https://github.com/shaikn6/nvidia-nim-rag-techniques"}
+  ]
+}
