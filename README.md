@@ -9,12 +9,11 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nagizaazshaik)
 [![Hugging Face](https://img.shields.io/badge/🤗%20Hugging%20Face-FFD21E?style=flat-square&logoColor=black)](https://huggingface.co/9mark9)
 [![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white)](https://www.kaggle.com/shaikizaaz)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:nagizaazs@gmail.com)
 
 </div>
 
 **I build LLM gateways, agent memory and red-team tools, and I report what they measure, including when my own model loses.**
-I am a generative AI and agentic AI engineer working toward a DBA in Applied AI at Belhaven University. My research is about how AI fails: agent security and robustness.
+I am a generative AI and LLM engineer focused on fintech, working toward a DBA in Applied AI at Belhaven University. My research is about how AI fails: agent security and robustness.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shaikn6/shaikn6/output/evidence-dark.svg">
@@ -140,6 +139,6 @@ Eight live demos on Hugging Face: [llm-safety-auditor](https://huggingface.co/sp
 
 <div align="center">
 
-<sub>Contact: <a href="mailto:nagizaazs@gmail.com">nagizaazs@gmail.com</a> · <!--REPO_COUNT_START-->32 public repos<!--REPO_COUNT_END--> · <a href="https://nagizaaz.vercel.app">Portfolio</a> · <a href="https://huggingface.co/9mark9">Hugging Face</a> · <a href="https://www.kaggle.com/shaikizaaz">Kaggle</a></sub>
+<sub><!--REPO_COUNT_START-->32 public repos<!--REPO_COUNT_END--> · <a href="https://nagizaaz.vercel.app">Portfolio</a> · <a href="https://huggingface.co/9mark9">Hugging Face</a> · <a href="https://www.kaggle.com/shaikizaaz">Kaggle</a> · <a href="https://www.linkedin.com/in/nagizaazshaik">LinkedIn</a></sub>
 
 </div>
