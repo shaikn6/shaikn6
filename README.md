@@ -15,8 +15,8 @@
 **Generative AI engineer for regulated fintech.** Data engineering → ML platform engineering → LLM and GenAI systems for
 financial services. Every project number below comes from the linked repository.
 
-- **20 pull requests merged upstream**, in crewAI, Ray, DSPy, MLflow and 14 other open-source projects ([list below](#open-source)).
-- **A governed LLM gateway with tests to match:** [llm-gateway](https://github.com/shaikn6/llm-gateway) is one OpenAI-compatible endpoint over Anthropic, OpenAI and Ollama with caching, rate limits, A/B routing and per-key cost tracking; 470+ tests at 99% line coverage. <!-- readme-truth: ignore -->
+- **25 pull requests merged upstream**, in crewAI, Ray, DSPy, MLflow and 18 other open-source projects ([list below](#open-source)).
+- **A governed LLM gateway with tests to match:** [llm-gateway](https://github.com/shaikn6/llm-gateway) is one OpenAI-compatible endpoint over Anthropic, OpenAI and Ollama with caching, rate limits, A/B routing and per-key cost tracking; 476 tests at 100% line coverage. <!-- readme-truth: ignore -->
 - **Security advisory with credit:** I reported a sandbox bypass in an AI-agent code executor through a GitHub security advisory; femto/minion adopted the fix and credited the report ([GHSA-m5v3-6ccr-cfgx](https://github.com/femto/minion/security/advisories/GHSA-m5v3-6ccr-cfgx)).
 
 **Now:** doctoral research (DBA, Applied AI) on how AI fails in regulated settings — AI-agent security and LLM robustness.
@@ -29,7 +29,7 @@ internship or full-time.
 
 | | |
 |---|---|
-| **[llm-gateway](https://github.com/shaikn6/llm-gateway)** `Python` `FastAPI` `Redis` | **One OpenAI-compatible endpoint over Anthropic, OpenAI and Ollama; 470+ tests at 99% line coverage, CI fails under 95%.** Response caching, sliding-window rate limits, deterministic A/B routing and per-key cost tracking; contract tests bind each provider request to the real SDK signatures. <!-- readme-truth: ignore --> |
+| **[llm-gateway](https://github.com/shaikn6/llm-gateway)** `Python` `FastAPI` `Redis` | **One OpenAI-compatible endpoint over Anthropic, OpenAI and Ollama; 476 tests at 100% line coverage, CI fails under 95%.** Response caching, sliding-window rate limits, deterministic A/B routing and per-key cost tracking; contract tests bind each provider request to the real SDK signatures. <!-- readme-truth: ignore --> |
 | **[fin-lora](https://github.com/shaikn6/fin-lora)** `PyTorch` `PEFT` · [demo](https://huggingface.co/spaces/9mark9/fin-lora-attack-demo) | **84.7% on LLM-labelled financial news vs 73.6% for zero-shot FinBERT.** LoRA-tuned Qwen2.5-0.5B for financial sentiment; on 267 human-labelled headlines it leads 76.8% to 71.2% (±5 points, not significant). A confidence cascade cuts average latency 63% for 0.4 points of accuracy, and a follow-up study measures how easily planted labels flip it. |
 | **[lethe](https://github.com/shaikn6/lethe)** `Go` · [demo](https://huggingface.co/spaces/9mark9/lethe-agent-memory) | **0.707 of the evidence in the top 10 on held-out LoCoMo vs 0.641 for the best hand-set rule; on LongMemEval it only ties that rule.** A memory server for AI agents that learns from feedback which memories to return, with Python, LangChain and MCP adapters. |
 
@@ -73,7 +73,13 @@ From my data, ML platform and ML engineering roles (2020 to 2026), not from the 
 
 ### Open source
 
-**Merged upstream (20):** [crewAI #8061](https://github.com/crewAIInc/crewAI/pull/8061) (streaming event fix, from a bug I reported) ·
+**25 pull requests merged across 22 open-source projects**, including crewAI, Ray, DSPy and MLflow.
+
+<details>
+<summary><b>All merged pull requests</b></summary>
+<br/>
+
+[crewAI #8061](https://github.com/crewAIInc/crewAI/pull/8061) (streaming event fix, from a bug I reported) ·
 [GENesis-AGI #2960](https://github.com/WingedGuardian/GENesis-AGI/pull/2960) (path-containment fix) ·
 [prefect #23367](https://github.com/PrefectHQ/prefect/pull/23367) (ECS guide import) ·
 [crewAI #8033](https://github.com/crewAIInc/crewAI/pull/8033) ·
@@ -92,9 +98,17 @@ From my data, ML platform and ML engineering roles (2020 to 2026), not from the 
 [pystac-client #931](https://github.com/stac-utils/pystac-client/pull/931) ·
 [fhir.resources #211](https://github.com/nazrulworld/fhir.resources/pull/211) ·
 [backtest-integrity-guard #33](https://github.com/suguobin2021/backtest-integrity-guard/pull/33) ·
-[hwspec #75](https://github.com/jiegui2025/hwspec/pull/75)<br/>
+[hwspec #75](https://github.com/jiegui2025/hwspec/pull/75) ·
+[feast #6991](https://github.com/feast-dev/feast/pull/6991) ·
+[feast #6995](https://github.com/feast-dev/feast/pull/6995) ·
+[WeKnora #5178](https://github.com/Tencent/WeKnora/pull/5178) ·
+[cline #15559](https://github.com/cline/cline/pull/15559) ·
+[mercury-agent #309](https://github.com/cosmicstack-labs/mercury-agent/pull/309)
+
+</details>
+
 **Security:** reported a sandbox bypass in an AI-agent code executor through a GitHub security advisory; a downstream project, femto/minion, adopted the fix and credited the report ([GHSA-m5v3-6ccr-cfgx](https://github.com/femto/minion/security/advisories/GHSA-m5v3-6ccr-cfgx)).<br/>
-**In review:** native Groq / Fireworks / Together providers for [crewAI](https://github.com/crewAIInc/crewAI/pulls?q=author%3Ashaikn6), and fixes to broken documentation samples in Dagster, Hugging Face Datasets, Feast, LlamaIndex, sqlc and others ([all open pull requests](https://github.com/search?q=author%3Ashaikn6+is%3Apr+is%3Aopen+-user%3Ashaikn6&type=pullrequests)).
+**In review:** native Groq / Fireworks / Together providers for [crewAI](https://github.com/crewAIInc/crewAI/pulls?q=author%3Ashaikn6), and fixes to broken documentation samples in Dagster, Hugging Face Datasets, LlamaIndex, sqlc and others ([all open pull requests](https://github.com/search?q=author%3Ashaikn6+is%3Apr+is%3Aopen+-user%3Ashaikn6&type=pullrequests)).
 
 ### Skills, with the repo that shows each
 
