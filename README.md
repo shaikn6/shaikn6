@@ -31,7 +31,7 @@ The ticker rebuilds every day from the GitHub API. The code fixes include [a str
 
 ### Found it, reported it, got credit
 
-Four GitHub security advisories list me as the reporter, and each one is published:
+Five GitHub security advisories list me as the reporter, and each one is published:
 
 | Project | Finding | Severity |
 |---|---|---|
@@ -39,6 +39,7 @@ Four GitHub security advisories list me as the reporter, and each one is publish
 | [yaroslaff/evalidate](https://github.com/yaroslaff/evalidate/security/advisories/GHSA-qjv2-hm6m-46vp) | The same bug class in a standalone safe-eval library. Fixed in 2.1.5 | Low |
 | [Zipstack/unstract](https://github.com/Zipstack/unstract/security/advisories/GHSA-ccvf-g5c7-hvqh) | An unauthenticated runner API could start any container through the mounted Docker socket. Fixed in 0.203.0 | Critical |
 | [theopenco/llmgateway](https://github.com/theopenco/llmgateway/security/advisories/GHSA-f7xp-798c-mghg) | The session signing secret fell back to a committed default. This is a different project from my own llm-gateway | High |
+| [chunxiaoxx/nautilus-compass](https://github.com/chunxiaoxx/nautilus-compass/security/advisories/GHSA-5f3j-px8j-54xj) | Unauthenticated cross-project memory disclosure and a path escape in the v14 HTTP API | High |
 
 I turned the first finding into a tool, [guard-gap-detector](https://github.com/shaikn6/guard-gap-detector). It is a read-only static detector, and it separates all 3 vulnerable fixtures from all 5 clean ones on its synthetic corpus. Those are eight fixtures I wrote, so it is not an accuracy estimate.
 
