@@ -141,6 +141,6 @@ Eight live demos on Hugging Face: [llm-safety-auditor](https://huggingface.co/sp
 
 <div align="center">
 
-<sub><!--REPO_COUNT_START-->32 public repos<!--REPO_COUNT_END--> · <a href="https://nagizaaz.vercel.app">Portfolio</a> · <a href="https://huggingface.co/9mark9">Hugging Face</a> · <a href="https://www.kaggle.com/shaikizaaz">Kaggle</a> · <a href="https://www.linkedin.com/in/nagizaazshaik">LinkedIn</a></sub>
+<sub><!--REPO_COUNT_START-->33 public repos<!--REPO_COUNT_END--> · <a href="https://nagizaaz.vercel.app">Portfolio</a> · <a href="https://huggingface.co/9mark9">Hugging Face</a> · <a href="https://www.kaggle.com/shaikizaaz">Kaggle</a> · <a href="https://www.linkedin.com/in/nagizaazshaik">LinkedIn</a></sub>
 
 </div>
