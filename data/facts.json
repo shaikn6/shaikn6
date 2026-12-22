@@ -4,6 +4,6 @@
     {"key": "prs", "label": "merged upstream pull requests", "live": true},
     {"key": "advisories", "label": "published security advisories with reporter credit", "value": "5", "source": "femto/minion, evalidate, Zipstack/unstract, theopenco/llmgateway, chunxiaoxx/nautilus-compass"},
     {"key": "spaces", "label": "live demos on Hugging Face", "value": "8", "source": "huggingface.co/9mark9"},
-    {"key": "tests", "label": "tests at 100% line coverage in llm-gateway", "value": "476", "source": "github.com/shaikn6/llm-gateway"}
+    {"key": "tests", "label": "tests at 100% line coverage in llm-gateway", "value": "501", "source": "github.com/shaikn6/llm-gateway"}
   ]
 }
