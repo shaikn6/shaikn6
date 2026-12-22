@@ -7,6 +7,10 @@ on:
   push:
     branches: [main]
 
+# Serialize runs: they all force-push the same `output` branch.
+concurrency:
+  group: profile-assets
+
 jobs:
   generate:
     permissions:
