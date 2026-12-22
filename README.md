@@ -16,6 +16,8 @@
 **I build LLM gateways, agent memory and red-team tools, and I report what they measure, including when my own model loses.**
 I am a generative AI and LLM engineer focused on fintech, working toward a DBA in Applied AI at Belhaven University. My research is about how AI fails: agent security and robustness.
 
+**Start here:** [guard-gap-detector](https://github.com/shaikn6/guard-gap-detector) (agent security), [llm-gateway](https://github.com/shaikn6/llm-gateway) (LLM infrastructure) and [fin-lora](https://github.com/shaikn6/fin-lora) (robustness research) — the three to read first.
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shaikn6/shaikn6/output/evidence-dark.svg">
   <img src="https://raw.githubusercontent.com/shaikn6/shaikn6/output/evidence-light.svg" width="100%" alt="Merged upstream pull requests, published security advisories, live demos and tests"/>
